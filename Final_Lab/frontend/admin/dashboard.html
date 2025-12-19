@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Shoe Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <!-- Toast Container for Notifications -->
+    <div class="toast-container"></div>
+    
+    <div class="admin-wrapper">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fas fa-shoe-prints me-2"></i>Admin Panel</h3>
+                <p class="text-muted small">Shoe Store Management</p>
+            </div>
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="dashboard.html" class="nav-link active">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products.html" class="nav-link">
+                            <i class="fas fa-box"></i>
+                            <span>Products</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="products-add.html" class="nav-link">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>Add Product</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="orders.html" class="nav-link">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Orders</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>View Website</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="../index.html" class="btn btn-outline-light btn-sm">
+                    <i class="fas fa-arrow-left me-1"></i>Back to Site
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <!-- Top Header -->
+            <header class="admin-header">
+                <div class="header-content">
+                    <h4>Admin Dashboard</h4>
+                    <div class="header-actions">
+                        <button onclick="loadDashboardData()" class="btn-admin btn-admin-sm btn-admin-primary me-2">
+                            <i class="fas fa-sync-alt"></i> Refresh
+                        </button>
+                        <span class="text-muted">
+                            <i class="fas fa-user-circle me-1"></i>Admin User
+                        </span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="admin-content">
+                <!-- Stats Cards -->
+                <!-- <div class="stats-grid" id="statsGrid">
+                    <div class="stat-card">
+                        <div class="stat-card-icon blue">
+                            <i class="fas fa-box"></i>
+                        </div>
+                        <div class="stat-card-value" id="totalProducts">0</div>
+                        <div class="stat-card-label">Total Products</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon green">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <div class="stat-card-value" id="totalCategories">0</div>
+                        <div class="stat-card-label">Categories</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon orange">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="stat-card-value" id="totalValue">$0</div>
+                        <div class="stat-card-label">Total Inventory Value</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card-icon purple">
+                            <i class="fas fa-cubes"></i>
+                        </div>
+                        <div class="stat-card-value" id="totalStock">0</div>
+                        <div class="stat-card-label">Total Stock</div>
+                    </div>
+                </div> -->
+
+                <!-- Quick Actions -->
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <h5>Quick Actions</h5>
+                    </div>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="products-add.html" class="btn-admin btn-admin-primary">
+                            <i class="fas fa-plus"></i> Add New Product
+                        </a>
+                        <a href="products.html" class="btn-admin btn-admin-success">
+                            <i class="fas fa-list"></i> View All Products
+                        </a>
+                        <a href="orders.html" class="btn-admin btn-admin-info">
+                            <i class="fas fa-shopping-cart"></i> Manage Orders
+                        </a>
+                        <a href="../index.html" target="_blank" class="btn-admin btn-admin-warning">
+                            <i class="fas fa-eye"></i> View Website
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recent Products -->
+                <div class="admin-card">
+                    <div class="admin-card-header">
+                        <h5>Recent Products</h5>
+                        <a href="products.html" class="btn-admin btn-admin-sm btn-admin-primary">View All</a>
+                    </div>
+                    <div id="recentProducts">
+                        <div class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p class="mt-2 text-muted">Loading products...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category Distribution -->
+                <!-- <div class="admin-card">
+                    <div class="admin-card-header">
+                        <h5>Products by Category</h5>
+                    </div>
+                    <div id="categoryChart">
+                        <div class="loading-spinner">
+                            <div class="spinner"></div>
+                            <p class="mt-2 text-muted">Loading categories...</p>
+                        </div>
+                    </div>
+                </div> -->
+            </div>
+        </main>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Check if jQuery is loaded
+        if (typeof jQuery === 'undefined') {
+            console.error('jQuery is not loaded!');
+            document.body.innerHTML = '<div style="padding: 50px; text-align: center;"><h2>Error: jQuery not loaded</h2><p>Please check your internet connection and refresh the page.</p></div>';
+        } else {
+            console.log('jQuery version:', jQuery.fn.jquery);
+        }
+        
+        // Check if backend is accessible
+        window.addEventListener('load', function() {
+            fetch('http://localhost:3002/api/products?limit=1')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Backend not responding');
+                    }
+                    console.log('Backend connection: OK');
+                })
+                .catch(error => {
+                    console.error('Backend connection failed:', error);
+                    const errorDiv = document.createElement('div');
+                    errorDiv.className = 'alert alert-danger';
+                    errorDiv.style.position = 'fixed';
+                    errorDiv.style.top = '80px';
+                    errorDiv.style.left = '280px';
+                    errorDiv.style.right = '20px';
+                    errorDiv.style.zIndex = '9999';
+                    errorDiv.innerHTML = `
+                        <strong>Backend Connection Error:</strong> Cannot connect to server at http://localhost:3002. 
+                        Please make sure the backend server is running. 
+                        <button onclick="location.reload()" class="btn btn-sm btn-primary ms-2">Retry</button>
+                    `;
+                    document.body.appendChild(errorDiv);
+                });
+        });
+    </script>
+    <script src="admin.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
+

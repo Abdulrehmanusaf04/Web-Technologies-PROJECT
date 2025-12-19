@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Success - BeShop</title>
+    <link rel="stylesheet" href="../assets/css/order-success.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="success-container">
+        <!-- Success Icon -->
+        <div class="success-icon">
+            <i class="fas fa-check-circle"></i>
+        </div>
+        
+        <h1>Order Placed Successfully!</h1>
+        <p class="success-message">Thank you for your order. We've received your order and will begin processing it right away.</p>
+        
+        <!-- Order Summary -->
+        <div class="order-summary">
+            <h2>Order Summary</h2>
+            
+            <!-- Order Details -->
+            <div class="order-details">
+                <div class="detail-row">
+                    <span class="detail-label">Order ID:</span>
+                    <span class="detail-value" id="orderId">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Order Date:</span>
+                    <span class="detail-value" id="orderDate">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Email:</span>
+                    <span class="detail-value" id="orderEmail">-</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Status:</span>
+                    <span class="detail-value status-badge" id="orderStatus">-</span>
+                </div>
+            </div>
+            
+            <!-- Order Items -->
+            <div class="order-items-section">
+                <h3>Order Items</h3>
+                <div id="orderItems" class="order-items">
+                    <!-- Order items will be loaded here -->
+                </div>
+            </div>
+            
+            <!-- Pricing Summary -->
+            <div class="pricing-summary">
+                <div class="price-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div id="discountRow" class="price-row discount-row" style="display: none;">
+                    <span>Discount:</span>
+                    <span id="discountAmount">-$0.00</span>
+                </div>
+                <div class="price-row total-row">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+            <a href="/index.html" class="btn btn-primary">Continue Shopping</a>
+            <a href="#" class="btn btn-secondary" id="viewOrdersBtn">View My Orders</a>
+        </div>
+        
+        <!-- Loading State -->
+        <div id="loadingState" class="loading-state">
+            <div class="spinner"></div>
+            <p>Loading order details...</p>
+        </div>
+        
+        <!-- Error State -->
+        <div id="errorState" class="error-state" style="display: none;">
+            <i class="fas fa-exclamation-circle"></i>
+            <p id="errorMessage">Error loading order details. Please try again.</p>
+            <button class="btn btn-primary" onclick="location.reload()">Retry</button>
+        </div>
+    </div>
+    
+    <!-- Footer -->
+    <div class="footer">
+        <div class="logo-hr">
+            <hr/>
+            <img src="../assets/images/footer-logo.png" alt="BeShop Logo" class="footer-logo-image" />
+            <hr/>
+        </div>
+        <div class="copyright">
+            <p>© 2025 BeShop | All Rights Reserved</p>
+        </div>
+    </div>
+    
+    <script src="../assets/js/order-success.js"></script>
+</body>
+</html>
+

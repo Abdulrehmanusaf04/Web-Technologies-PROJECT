@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Preview - BeShop</title>
+    <link rel="stylesheet" href="../assets/css/order-preview.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <img src="../assets/images/logo.png" alt="BeShop Logo" class="logo-image" />
+            <h1>Order Preview</h1>
+        </div>
+    </header>
+
+    <main class="order-preview-container">
+        <div class="preview-content">
+            <!-- Cart Items Section -->
+            <section class="cart-items-section">
+                <h2 class="section-title">Cart Items</h2>
+                <div id="cartItems" class="cart-items">
+                    <!-- Cart items will be loaded here -->
+                </div>
+                <div id="emptyCart" class="empty-cart" style="display: none;">
+                    <p>Your cart is empty.</p>
+                    <a href="../index.html" class="btn btn-secondary">Go Back to Shopping</a>
+                </div>
+            </section>
+
+            <!-- Order Summary Section -->
+            <section class="order-summary-section">
+                <h2 class="section-title">Order Summary</h2>
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div id="discountRow" class="summary-row discount-row" style="display: none;">
+                        <span>Discount (<span id="discountPercent">0</span>%):</span>
+                        <span id="discountAmount">-$0.00</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Grand Total:</span>
+                        <span id="grandTotal">$0.00</span>
+                    </div>
+                </div>
+
+                <!-- Coupon Code Section -->
+                <div class="coupon-section">
+                    <label for="couponCode">Coupon Code (Optional):</label>
+                    <div class="coupon-input-group">
+                        <input type="text" id="couponCode" placeholder="Enter coupon code (e.g., SAVE10)">
+                        <button id="applyCoupon" class="btn-coupon">Apply</button>
+                    </div>
+                    <div id="couponMessage" class="coupon-message"></div>
+                </div>
+
+                <!-- Customer Email Section -->
+                <div class="email-section">
+                    <label for="customerEmail">Email Address *</label>
+                    <input type="email" id="customerEmail" placeholder="your.email@example.com" required>
+                    <small class="form-help">We'll send order confirmation to this email</small>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button id="goBackBtn" class="btn btn-secondary">Go Back to Cart</button>
+                    <button id="confirmOrderBtn" class="btn btn-primary">Confirm Order</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="loading-spinner"></div>
+        <p>Processing your order...</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="logo-hr">
+            <hr/>
+            <img src="../assets/images/footer-logo.png" alt="BeShop Logo" class="footer-logo-image" />
+            <hr/>
+        </div>
+        <div class="copyright">
+            <p>© 2025 BeShop | All Rights Reserved</p>
+        </div>
+    </div>
+
+    <script src="../assets/js/order-preview.js"></script>
+</body>
+</html>
+

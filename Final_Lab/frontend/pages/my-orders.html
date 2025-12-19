@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Orders - BeShop</title>
+    <link rel="stylesheet" href="../assets/css/my-orders.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <img src="../assets/images/logo.png" alt="BeShop Logo" class="logo-image" />
+            <h1>My Orders</h1>
+        </div>
+    </header>
+
+    <main class="my-orders-container">
+        <!-- Email Input Section -->
+        <section class="email-section">
+            <h2>Enter Your Email Address</h2>
+            <p class="section-description">View all orders placed with your email address</p>
+            
+            <form id="emailForm" class="email-form">
+                <div class="form-group">
+                    <label for="emailInput">Email Address *</label>
+                    <div class="input-group">
+                        <input 
+                            type="email" 
+                            id="emailInput" 
+                            placeholder="your.email@example.com" 
+                            required
+                            autocomplete="email"
+                        >
+                        <button type="submit" class="btn btn-primary" id="searchBtn">
+                            <i class="fas fa-search"></i> Search Orders
+                        </button>
+                    </div>
+                    <small class="form-help">Enter the email address you used when placing orders</small>
+                </div>
+            </form>
+        </section>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="loading-state" style="display: none;">
+            <div class="spinner"></div>
+            <p>Loading your orders...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="error-state" style="display: none;">
+            <i class="fas fa-exclamation-circle"></i>
+            <p id="errorMessage">Error loading orders. Please try again.</p>
+        </div>
+
+        <!-- No Orders State -->
+        <div id="noOrdersState" class="no-orders-state" style="display: none;">
+            <i class="fas fa-shopping-bag"></i>
+            <h3>No Orders Found</h3>
+            <p>No orders were found for this email address.</p>
+            <a href="/index.html" class="btn btn-primary">Continue Shopping</a>
+        </div>
+
+        <!-- Orders List Section -->
+        <section id="ordersSection" class="orders-section" style="display: none;">
+            <div class="orders-header">
+                <h2 id="ordersTitle">Your Orders</h2>
+                <p id="ordersCount" class="orders-count"></p>
+            </div>
+            
+            <div id="ordersList" class="orders-list">
+                <!-- Orders will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="logo-hr">
+            <hr/>
+            <img src="../assets/images/footer-logo.png" alt="BeShop Logo" class="footer-logo-image" />
+            <hr/>
+        </div>
+        <div class="copyright">
+            <p>© 2025 BeShop | All Rights Reserved</p>
+        </div>
+    </div>
+
+    <script src="../assets/js/my-orders.js"></script>
+</body>
+</html>
+

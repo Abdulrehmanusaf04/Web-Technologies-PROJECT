@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Order Management - BeShop</title>
+    <link rel="stylesheet" href="../assets/css/admin-orders.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <img src="../assets/images/logo.png" alt="BeShop Logo" class="logo-image" />
+            <h1>Order Management</h1>
+            <a href="/index.html" class="btn-back">Back to Home</a>
+        </div>
+    </header>
+
+    <main class="admin-orders-container">
+        <!-- Admin Token Input Section -->
+        <section class="admin-auth-section">
+            <h2>Admin Authentication</h2>
+            <p class="section-description">Enter your admin token to manage orders</p>
+            
+            <div class="auth-form">
+                <div class="form-group">
+                    <label for="adminToken">Admin Token *</label>
+                    <input 
+                        type="password" 
+                        id="adminToken" 
+                        placeholder="Enter admin token" 
+                        required
+                    >
+                    <small class="form-help">Default: admin-secret-token-change-in-production</small>
+                </div>
+                <button type="button" id="loadOrdersBtn" class="btn btn-primary">
+                    <i class="fas fa-sync"></i> Load Orders
+                </button>
+            </div>
+        </section>
+
+        <!-- Loading State -->
+        <div id="loadingState" class="loading-state" style="display: none;">
+            <div class="spinner"></div>
+            <p>Loading orders...</p>
+        </div>
+
+        <!-- Error State -->
+        <div id="errorState" class="error-state" style="display: none;">
+            <i class="fas fa-exclamation-circle"></i>
+            <p id="errorMessage">Error loading orders. Please check your admin token.</p>
+        </div>
+
+        <!-- Orders List Section -->
+        <section id="ordersSection" class="orders-section" style="display: none;">
+            <div class="orders-header">
+                <h2>All Orders</h2>
+                <p id="ordersCount" class="orders-count"></p>
+            </div>
+            
+            <div id="ordersList" class="orders-list">
+                <!-- Orders will be loaded here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="logo-hr">
+            <hr/>
+            <img src="../assets/images/footer-logo.png" alt="BeShop Logo" class="footer-logo-image" />
+            <hr/>
+        </div>
+        <div class="copyright">
+            <p>© 2025 BeShop | All Rights Reserved</p>
+        </div>
+    </div>
+
+    <script src="../assets/js/admin-orders.js"></script>
+</body>
+</html>
+

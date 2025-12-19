@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Web Technologies Task</title>
+</head>
+<body>
+    <div class="home" style="overflow-x: hidden;">
+        <!-- Banner Section -->
+        <div class="navbar">
+            <img 
+                src="assets/images/logo.png"
+                alt="bepr Logo"
+                class="logo-nav-image"
+            >
+            <ul>
+                <li>
+                    <a class="home-link" href="#">Home</a>
+                    <a href="#">About us</a>
+                    <a href="admin/dashboard.html">Admin Panel</a>
+                    <a href="pages/checkout.html">Checkout</a>
+                    <a href="http://localhost:3002/order/preview">Order Preview</a>
+                    <a href="http://localhost:3002/my-orders">My Orders</a>
+                    <a href="#">Contact us</a>
+                    <a href="#">Buy now</a>
+                </li>
+            </ul>
+            <div class="nav-icons">
+                <a href="http://localhost:3002/my-orders" title="My Orders">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="http://localhost:3002/order/preview" title="Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </a>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="banner">
+            <!-- <div class="checkout-link">
+                <a href="pages/checkout.html"><button class="checkout-button">Checkout</button></a> 
+            </div>
+            <div class="crud-link">
+                <a href="crud_Jquery.html"><button class="crud-button">Crud</button></a> 
+            </div> -->
+            <!-- <a href="checkout.html"><button class="checkout-button">Checkout</button></a> -->
+            <div class="banner-content">
+                <img
+                    src="assets/images/logo.png"
+                    alt="bepr Logo"
+                    class="logo-image"
+                />
+                <i class="fa-solid fa-bars"></i>
+                <img
+                    src="assets/images/Banner.png"
+                    alt="bepr banner stats"
+                    class="stats-image"
+                />
+                <div class="banner-text">
+                    <h1>STANDOUT THE<br/>CROWD</h1>
+                    <h2>We help brands communicate<br/>with society</h2>
+                </div>
+            </div>
+        </div>
+
+        <!-- Welcome section -->
+        <div class="welcome-section">
+            <div class="welcome-top">
+                <div class="welcome-top-text">
+                    <h1>WELCOME TO<br/> BE PR AGENCY</h1>
+                    <p class="first-para">Perfect advertising solution for your<br/> brand</p>
+                    <p class="second-para">Vitae adipiscing turpis. Aenean ligula nibh, molestie id viverra a<br/>dapibus at dolor. In iaculis viverra neque, ac eleifend ante lobortis id. In<br/>viverra ipsum ac eros tris eifend ante lobortis is viverra neque ac.</p>
+                    <p class="third-para">Aenean ligula nibh, molestie id viverra a, dapibus at dolor. In iaculis viverra neque, ac<br/>eleifend ante lobortis id. In viverra ipsum ac eros tristique dignissim.</p>
+                    <img
+                        src="assets/images/welcome-pinki-tiny.png"
+                        alt="welcome"
+                        class="welcome-topleft-image"
+                    />
+                </div>
+                <div class="welcome-top-image">
+                    <img
+                        src="assets/images/welcome-top-img.jpg"
+                        alt="welcome"
+                        class="welcome-topright-image"
+                    />
+                </div>
+            </div>
+            <div class="welcome-bottom">
+                <div class="welcome-bottom-left">
+                    <img
+                        src="assets/images/welcome-bottom-img1.png"
+                        alt="welcome"
+                        class="welcome-bottomleft-image"
+                    />
+                </div>
+                <div class="welcome-bottom-right">
+                    <div class="welcome-bottom-right-content">
+                      <div class-="trusted-img-text">
+                        <img
+                            src="assets/images/welcome-bottom-img2.jpg"
+                            alt="welcome"
+                            class="welcome-bottomright-image"
+                        />
+                        <p class="trusted-by-txt">Trusted by the best</p>
+                        <p class="trusted-by-below">Vitae adipiscing turpis. Aenean ligula nibh,<br/>molestie Aenean ligula nibh, molestie id viverra<br/>a, dapibus at dolor. In iaculis viverra neque, ac<br/>eleifend ante lobortis.</p>
+                      </div>
+                      <div class="whats-the-point">
+                        <div class="whats-the-point-content">
+                            <p class="whats-the-point-title">What's the point</p>
+                            <div class="whats-the-point-lines">
+                               <i class="fa-solid fa-check"></i>
+                               <p>100% Responsive & Retina <br/>ready</p>
+                            </div>
+                            <div class="whats-the-point-lines">
+                                <i class="fa-solid fa-check"></i>
+                                <p>Best drag&drop page builder</p>
+                            </div>
+                            <div class="whats-the-point-lines">
+                                <i class="fa-solid fa-check"></i>
+                                <p>Tons of shortcodes</p>
+                            </div>
+                            <div class="whats-the-point-lines">
+                                <i class="fa-solid fa-check"></i>
+                                <p>SEO optimized</p>
+                            </div>
+                            <div class="whats-the-point-lines">
+                                <i class="fa-solid fa-check"></i>
+                                <p>and so much more...</p>
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Offer Section -->
+         <div class="offer-section">
+            <div class="offer-section-content">
+                <h1>WHAT CAN WE OFFER</h1>
+                <hr/>
+                <!-- Row 1 -->
+                <div class="offer-items-R1">
+                    <div class="offer-items-R1-1">
+                        <div class="offer-items-R1-1-icon">
+                            <i class="fa-solid fa-user-group"></i>
+                        </div>
+                        <div class="offer-items-R1-1-line">
+                            <p class="offer-items-R1-1-heading">
+                                Media relations
+                            </p>
+                            <p class="offer-items-R1-1-para">
+                                Vitae adipiscing turpis. Aenean ligula nibh in,<br/>molestie id viverra a, dapibus at dolor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="offer-items-R1-1">
+                        <div class="offer-items-R1-1-icon">
+                            <i class="fa-solid fa-hourglass-half"></i>
+                        </div>
+                        <div class="offer-items-R1-1-line">
+                            <p class="offer-items-R1-1-heading">
+                                Corporate PR
+                            </p>
+                            <p class="offer-items-R1-1-para">
+                                Vitae adipiscing turpis. Aenean ligula nibh in,<br/>molestie id viverra a, dapibus at dolor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="offer-items-R1-1">
+                        <div class="offer-items-R1-1-icon">
+                            <i class="fa-solid fa-credit-card"></i>
+                        </div>
+                        <div class="offer-items-R1-1-line">
+                            <p class="offer-items-R1-1-heading">
+                                Crisis situations PR
+                            </p>
+                            <p class="offer-items-R1-1-para">
+                                Vitae adipiscing turpis. Aenean ligula nibh in,<br/>molestie id viverra a, dapibus at dolor.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Row 2 -->
+                <div class="offer-items-R2">
+                    <div class="offer-items-R1-1">
+                        <div class="offer-items-R1-1-icon">
+                            <i class="fa-solid fa-box-archive"></i>
+                        </div>
+                        <div class="offer-items-R1-1-line">
+                            <p class="offer-items-R1-1-heading">
+                                Product PR
+                            </p>
+                            <p class="offer-items-R1-1-para">
+                                Vitae adipiscing turpis. Aenean ligula nibh in,<br/>molestie id viverra a, dapibus at dolor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="offer-items-R1-1">
+                        <div class="offer-items-R1-1-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div class="offer-items-R1-1-line">
+                            <p class="offer-items-R1-1-heading">
+                                Social Media PR
+                            </p>
+                            <p class="offer-items-R1-1-para">
+                                Vitae adipiscing turpis. Aenean ligula nibh in,<br/>molestie id viverra a, dapibus at dolor.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="offer-items-R1-1">
+                        <div class="offer-items-R1-1-icon">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <div class="offer-items-R1-1-line">
+                            <p class="offer-items-R1-1-heading">
+                                Events
+                            </p>
+                            <p class="offer-items-R1-1-para">
+                                Vitae adipiscing turpis. Aenean ligula nibh in,<br/>molestie id viverra a, dapibus at dolor.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Listing Section -->
+        <div class="product-listing-section">
+            <div class="product-listing-container">
+                <h1 class="product-listing-title">OUR PRODUCTS</h1>
+                <hr class="product-listing-hr"/>
+                
+                <!-- Filters Section -->
+                <div class="product-filters">
+                    <div class="filter-group">
+                        <label for="categoryFilter">Category:</label>
+                        <select id="categoryFilter" class="filter-select">
+                            <option value="all">All Categories</option>
+                            <!-- Categories will be populated dynamically -->
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="minPrice">Min Price ($):</label>
+                        <input type="number" id="minPrice" class="filter-input" placeholder="0" min="0" step="0.01">
+                    </div>
+                    <div class="filter-group">
+                        <label for="maxPrice">Max Price ($):</label>
+                        <input type="number" id="maxPrice" class="filter-input" placeholder="1000" min="0" step="0.01">
+                    </div>
+                    <div class="filter-group">
+                        <button id="applyFilters" class="filter-btn">Apply Filters</button>
+                        <button id="clearFilters" class="filter-btn filter-btn-secondary">Clear</button>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div id="productsGrid" class="products-grid">
+                    <!-- Products will be loaded here -->
+                </div>
+
+                <!-- Loading Spinner -->
+                <div id="productsLoading" class="products-loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Loading products...</p>
+                </div>
+
+                <!-- Pagination Controls -->
+                <div id="paginationControls" class="pagination-controls">
+                    <!-- Pagination will be generated here -->
+                </div>
+
+                <!-- Products Info -->
+                <div id="productsInfo" class="products-info">
+                    <!-- Product count info -->
+                </div>
+                
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <a href="http://localhost:3002/my-orders" class="quick-action-btn">
+                        <i class="fa-solid fa-list"></i>
+                        <span>View My Orders</span>
+                    </a>
+                    <a href="http://localhost:3002/order/preview" class="quick-action-btn">
+                        <i class="fa-solid fa-shopping-cart"></i>
+                        <span>View Cart</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonial Section -->
+         <div class="testimonial-section">
+            <h2 class="testimonial-title"> What our clients say about us</h2>
+            <h2 class="testimonial-title2"> Customers Testimonials</h2>
+            <div class="testimonial-cards">
+                <div class="cards">
+                    <div class="cards-content">
+                        <p>99</p>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet<br/>dolor sit amet<br/>consectetur adipiscing elit </p>
+
+                        <img 
+                            src="assets/images/crousel1.webp"
+                            alt="bepr Logo"
+                            class="card-image"
+                        >
+                        <p>Alex Smith</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-content">
+                        <p>99</p>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet<br/>dolor sit amet<br/>consectetur adipiscing elit </p>
+
+                        <img 
+                            src="assets/images/crousel2.webp"
+                            alt="bepr Logo"
+                            class="card-image"
+                        >
+                        <p>Alex Smith</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-content">
+                         <p>99</p>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet<br/>dolor sit amet<br/>consectetur adipiscing elit </p>
+
+                        <img 
+                            src="assets/images/crousel3.webp"
+                            alt="bepr Logo"
+                            class="card-image"
+                        >
+                        <p>Alex Smith</p>
+                    </div>
+                </div>
+                <div class="cards">
+                    <div class="cards-content">
+                         <p>99</p>
+                        <div class="testimonial-stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet<br/>dolor sit amet<br/>consectetur adipiscing elit </p>
+
+                        <img 
+                            src="assets/images/crousel3.webp"
+                            alt="bepr Logo"
+                            class="card-image"
+                        >
+                        <p>Alex Smith</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+            
+        <!-- Process Section -->
+        <div class="process-section">
+            <div class="process-section-container">
+                <img
+                    src="assets/images/process-img.jpg"
+                    alt="welcome"
+                    class="process-image"
+                />
+                <div class="process-content-txt">
+                    <h1>THE PROCESS</h1>
+                    <p class="process-para1">We design efficient brand<br/>communication</p>
+                    <p class="process-para2">Curabitur et ligula. Ut molestie a, ultricies porta urna. Vestibulum<br/> commodo volutpat a, convallis ac, laoreet enim. Phasellus fermentum<br/> in, dolor. Pellentesque facilisis. Nulla imperdiet sit amet magna.</p>
+                    <p class="process-para3">Aliquam erat ac ipsum. Integer aliquam purus. Quisque lorem tortor fringilla sed,<br/>vestibulum id, eleifend justo vel bibendum sapien massa ac turpis faucibus orci luctus<br/>non, consectetuer lobortis quis, varius in, purus.</p>
+                </div>
+            </div>
+            <div class="process-section-video">
+                <div class="process-video-txt">
+                    <p class="process-video-heading">NULLA IMPERDIET SIT<br/>AMET MAGNA</p>
+                    <p class="process-video-para">Vitae adipiscing turpis. Aenean ligula nibh,<br/> molestie Aenean ligula nibh, molestie id<br/>viverra a, dapibus at dolor. In iaculis viverra <br/>neque, ac eleifend ante lobortis.</p>
+                </div>
+                <div class="process-video-frame">
+                    <iframe
+                        width="570" height="345" 
+                        src="https://www.youtube.com/embed/8n0ORo2PeFU?si=iwGQ9Wx94Fv13qbD" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Let's Get Started -->
+         <div class="get-started">
+            <div class="get-started-txt">
+                <h1>LET'S GET <br/>STARTED</h1>
+            </div>
+         </div>
+
+         <!-- Footer -->
+          <div class="footer">
+            <div class="logo-hr">
+                <hr/>
+                <img
+                    src="assets/images/footer-logo.png"
+                    alt="bepr Logo"
+                    class="footer-logo-image"
+                />
+                <hr/>
+            </div>
+            <div class="footer-txt">
+                <div class="how-we-do">
+                    <p class="how-we-do-heading">How we do it</p>
+                    <div class="whats-the-point-lines">
+                        <i class="fa-solid fa-check"></i>
+                        <p class="how-we-do-para">Suspendisse a pellentesque dui, non felis.</p>
+                    </div>
+                    <div class="whats-the-point-lines">
+                        <i class="fa-solid fa-check"></i>
+                        <p class="how-we-do-para">Quisque lorem tortor fringilla sed.</p>
+                    </div>
+                    <div class="whats-the-point-lines">
+                        <i class="fa-solid fa-check"></i>
+                        <p class="how-we-do-para">Nulla ipsum dolor lacus, suscipit adipiscing.</p>
+                    </div>
+                </div>
+                <div class="why-we-do">
+                    <p class="why-we-do-heading">Why we do it</p>
+                    <p class="why-we-do-para">Vitae adipiscing turpis. Aenean ligula nibh, molestie id viverra a,<br/> dapibus at dolor. In iaculis viverra neque, ac eleifend ante lobortis<br/>id. In viverra ipsum ac eros tris. Aenean ligula nibh, molestie id<br/> viverra a, dapibus at dolor. In iaculis viverra neque, ac eleifend<br/>ante lobortis id. In viverra ipsum ac eros.</p>
+                </div>
+                <div class="why-important">
+                    <p class="why-important-heading">Why it’s important</p>
+                    <p class="why-important-para">Curabitur et ligula. Ut molestie a, ultricies porta urna. Vestibulum<br/> commodo volutpat a, convallis ac, laoreet enim. Phasellus<br/> fermentum in, dolor. Pellentesque facilisis. Nulla imperdiet sit<br/> amet magna. Vestibulum dapibus, mauris nec malesuada fames<br/> ac turpis velit, rhoncus eu luctus et.</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Betheme by Muffin group | All Rights Reserved | Powered by WordPress</p>
+            </div>
+          </div>
+    </div>
+    <script>
+        // Testimonials functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const testimonialSection = document.querySelector('.testimonial-section');
+    const testimonialCards = document.querySelectorAll('.cards');
+    const viewMoreBtn = document.createElement('button');
+    
+    // Style the View More button to match your theme
+    viewMoreBtn.textContent = 'View More Testimonials';
+    viewMoreBtn.style.cssText = `
+        display: block;
+        margin: 30px auto;
+        padding: 12px 24px;
+        background-color: #e30569;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    `;
+    
+    // Add hover effect for button
+    viewMoreBtn.addEventListener('mouseenter', function() {
+        this.style.backgroundColor = '#c0045a';
+        this.style.transform = 'translateY(-2px)';
+    });
+    
+    viewMoreBtn.addEventListener('mouseleave', function() {
+        this.style.backgroundColor = '#e30569';
+        this.style.transform = 'translateY(0)';
+    });
+    
+    // Initially hide all cards beyond the first three
+    testimonialCards.forEach((card, index) => {
+        if (index >= 3) {
+            card.style.display = 'none';
+            card.style.opacity = '0';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+        }
+    });
+    
+    // Insert the button after the testimonial cards container
+    testimonialSection.appendChild(viewMoreBtn);
+    
+    let allTestimonialsVisible = false;
+    
+    // Function to show all testimonials with smooth animation
+    function showAllTestimonials() {
+        testimonialCards.forEach((card, index) => {
+            if (index >= 3) {
+                card.style.display = 'block';
+                // Use setTimeout to trigger the opacity transition
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 50 * (index - 3));
+            }
+        });
+        viewMoreBtn.textContent = 'View Less';
+        allTestimonialsVisible = true;
+    }
+    
+    // Function to hide extra testimonials with smooth animation
+    function hideExtraTestimonials() {
+        testimonialCards.forEach((card, index) => {
+            if (index >= 3) {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                // Hide after transition completes
+                setTimeout(() => {
+                    card.style.display = 'none';
+                }, 500);
+            }
+        });
+        viewMoreBtn.textContent = 'View More Testimonials';
+        allTestimonialsVisible = false;
+    }
+    
+    // Click event for View More button
+    viewMoreBtn.addEventListener('click', function() {
+        if (!allTestimonialsVisible) {
+            showAllTestimonials();
+        } else {
+            hideExtraTestimonials();
+        }
+    });
+    
+    // Hover event for the entire section
+    testimonialSection.addEventListener('mouseenter', function() {
+        if (!allTestimonialsVisible) {
+            showAllTestimonials();
+        }
+    });
+    
+    testimonialSection.addEventListener('mouseleave', function() {
+        if (allTestimonialsVisible) {
+            // Optional: Keep testimonials visible on mouse leave
+            // Or uncomment below to hide on mouse leave:
+            // hideExtraTestimonials();
+        }
+    });
+});
+    </script>
+    <script src="assets/js/products.js"></script>
+</body>
+</html>
